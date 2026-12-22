@@ -1,0 +1,15 @@
+
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.DS_Store
+
+# Dataset files
+data/raw/
+data/processed/*.csv
+
+# Temporary test files
+empty_test.csv
+
